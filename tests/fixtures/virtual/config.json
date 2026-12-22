@@ -1,0 +1,13 @@
+{
+  "environment": "VIRTUAL_ONLY",
+  "pause_motion_owner": "compiler",
+  "pause_scripts_empty": true,
+  "limits": [[0, 220], [0, 220], [0, 250]],
+  "parking_xy": [10, 210],
+  "z_lift_mm": 50,
+  "retract_mm": 1.9,
+  "mark_z_mm": 0.2,
+  "marks": [{"start": [190, 190], "end": [195, 190], "extrusion_mm": 0.2}],
+  "excluded_rectangles": [[0, 0, 100, 100]],
+  "next_entry_xyz": [0, 0, 0.2]
+}

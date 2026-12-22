@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "octoprint-continuous-printing"
+version = "0.1.0a2"
+description = "Continuous G-code compilation for OctoPrint"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9"
+authors = [{name = "navaismo"}]
+maintainers = [{name = "navaismo"}]
+
+[project.urls]
+"Author profile" = "https://github.com/navaismo"
+
+[project.entry-points."octoprint.plugin"]
+continuous_printing = "octoprint_continuous_printing"
+
+[project.scripts]
+ocp-compile = "octoprint_continuous_printing.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["octoprint_continuous_printing*"]
+
+[tool.setuptools.package-data]
+octoprint_continuous_printing = ["templates/*.jinja2", "static/js/*.js", "static/css/*.css"]

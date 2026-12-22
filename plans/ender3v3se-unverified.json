@@ -1,0 +1,11 @@
+{
+  "printer": "Creality Ender-3 V3 SE",
+  "nominal_build_volume_mm": [220, 220, 250],
+  "coordinate_limits": null,
+  "physical_travel_bounds": null,
+  "software_endstops": null,
+  "service_zones": null,
+  "firmware_family": "custom Marlin bugfix 2.1.x",
+  "installed_firmware_build": null,
+  "physically_verified": false
+}

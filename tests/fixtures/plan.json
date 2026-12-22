@@ -1,0 +1,30 @@
+{
+  "profile": {
+    "id": "synthetic",
+    "min_xyz": [
+      0,
+      0,
+      0
+    ],
+    "max_xyz": [
+      220,
+      220,
+      250
+    ],
+    "max_hotend": 250,
+    "max_bed": 100
+  },
+  "segments": [
+    {
+      "path": "segment1.gcode",
+      "startup_end": 9,
+      "body_end": 16,
+      "advance_after_mm": 100
+    },
+    {
+      "path": "segment2.gcode",
+      "startup_end": 9,
+      "body_end": 16
+    }
+  ]
+}

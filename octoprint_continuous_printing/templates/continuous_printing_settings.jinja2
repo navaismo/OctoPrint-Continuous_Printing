@@ -1,0 +1,27 @@
+<div class="ocp-settings" data-bind="with: settings.plugins.continuous_printing">
+  <h3>Printer safety and motion</h3>
+  <p>Optional: enter measured software endstop limits and parking coordinates. Until then, review compilation uses provisional profile-based values; the build volume does not establish physical travel limits.</p>
+  <div class="ocp-setting-row"><label>X minimum <input type="number" step="any" data-bind="value: xmin, valueUpdate: 'input', event: {input: function() { limits_verified(false); return true; }}"></label><label>X maximum <input type="number" step="any" data-bind="value: xmax, valueUpdate: 'input', event: {input: function() { limits_verified(false); return true; }}"></label></div>
+  <div class="ocp-setting-row"><label>Y minimum <input type="number" step="any" data-bind="value: ymin, valueUpdate: 'input', event: {input: function() { limits_verified(false); return true; }}"></label><label>Y maximum <input type="number" step="any" data-bind="value: ymax, valueUpdate: 'input', event: {input: function() { limits_verified(false); return true; }}"></label></div>
+  <div class="ocp-setting-row"><label>Z minimum <input type="number" step="any" data-bind="value: zmin, valueUpdate: 'input', event: {input: function() { limits_verified(false); return true; }}"></label><label>Z maximum <input type="number" step="any" data-bind="value: zmax, valueUpdate: 'input', event: {input: function() { limits_verified(false); return true; }}"></label></div>
+  <label class="checkbox"><input type="checkbox" data-bind="checked: limits_verified"> I verified these software endstop limits.</label>
+  <div class="ocp-setting-row"><label>Parking X (mm) <input type="number" step="any" data-bind="value: parking_x"></label><label>Parking Y (mm) <input type="number" step="any" data-bind="value: parking_y"></label></div>
+  <div class="ocp-setting-row"><label>Z lift (mm) <input type="number" step="any" data-bind="value: z_lift"></label><label>Dry-run offset (mm) <input type="number" step="any" data-bind="value: dry_offset"></label></div>
+  <div class="ocp-setting-row"><label>XY travel (mm/min) <input type="number" step="any" data-bind="value: xy_feedrate"></label><label>Z travel (mm/min) <input type="number" step="any" data-bind="value: z_feedrate"></label></div>
+  <h3>Fixture clearance and anti-oozing</h3>
+  <div class="ocp-setting-row"><label>Fixture height (mm) <input type="number" step="0.01" data-bind="value: fixture_height"></label><label>Transition clearance Z (mm) <input type="number" step="0.1" data-bind="value: transition_clearance_z"></label></div>
+  <label class="checkbox"><input type="checkbox" data-bind="checked: anti_oozing"> Prepare experimental standby script drafts</label>
+  <label>Standby nozzle temperature (°C) <input type="number" step="1" data-bind="value: standby_temperature"></label>
+  <p>Standby requires reviewed pause and resume scripts. The resume script must wait for the saved printing temperature before extrusion. Clearance does not establish safety for the full toolhead or taller objects.</p>
+  <details><summary>Optional purge script draft</summary>
+    <p>Purging is disabled by default. Enable it only after confirming the configured parking position is clear of fabric, fixtures and the toolhead for the entire purge.</p>
+    <label class="checkbox"><input type="checkbox" data-bind="checked: purge_enabled"> Include a purge at the parking position in the printing script draft</label>
+    <label class="checkbox"><input type="checkbox" data-bind="checked: purge_zone_reviewed"> I reviewed the parking purge zone</label>
+    <label>Purge length (mm) <input type="number" min="0" step="0.1" data-bind="value: purge_length"></label>
+  </details>
+  <h3>Pause scripts and display</h3>
+  <p>Review the installed pause and resume scripts in OctoPrint's G-code Scripts settings. A dry run requires non-extruding scripts. Static inspection cannot establish physical clearance.</p>
+  <label class="checkbox"><input type="checkbox" data-bind="checked: pause_scripts_reviewed"> I reviewed the scripts and they own parking and restoration.</label>
+  <label class="checkbox"><input type="checkbox" data-bind="checked: lcd_enabled"> Enable optional LCD_E3V3SE integration</label>
+  <label class="checkbox"><input type="checkbox" data-bind="checked: debug_logging"> Enable debug logging</label>
+</div>

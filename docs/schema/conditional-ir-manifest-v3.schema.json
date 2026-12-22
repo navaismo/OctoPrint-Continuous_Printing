@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ocp:conditional-ir-manifest:3",
+  "title": "Non-executable conditional continuous job manifest",
+  "type": "object",
+  "required": ["schema_version", "kind", "compiler_version", "executable", "live_print_approved", "validation_status", "artifact", "validation_report", "segments", "checkpoints", "firmware_requirements", "firmware_evidence", "firmware_comparison", "machine_profile", "transition_status", "execution_blockers"],
+  "properties": {
+    "schema_version": {"const": 3},
+    "kind": {"const": "NON_EXECUTABLE_IR_MANIFEST"},
+    "compiler_version": {"type": "string"},
+    "executable": {"const": false},
+    "live_print_approved": {"const": false},
+    "validation_status": {"const": "CONDITIONAL"},
+    "artifact": {"$ref": "#/$defs/file"},
+    "validation_report": {"$ref": "#/$defs/file"},
+    "segments": {"type": "array", "minItems": 2, "maxItems": 16, "items": {"type": "object", "required": ["id", "source", "adapter", "source_boundaries", "boundary_status"]}},
+    "checkpoints": {"type": "array"},
+    "firmware_requirements": {"type": "array"},
+    "firmware_evidence": {"type": "object"},
+    "firmware_comparison": {"type": "object"},
+    "machine_profile": {"type": "object", "required": ["physically_verified"], "properties": {"physically_verified": {"const": false}}},
+    "transition_status": {"const": "UNRESOLVED"},
+    "execution_blockers": {"type": "array", "minItems": 1}
+  },
+  "$defs": {"file": {"type": "object", "required": ["name", "sha256"], "properties": {"name": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}}}
+}

@@ -1,0 +1,19 @@
+{
+  "checkpoint_order": [
+    "insert_1",
+    "reposition_1",
+    "insert_2"
+  ],
+  "endpoint": "VIRTUAL",
+  "octoprint": "2.0.1",
+  "pause_motion_owner": "host_scripts",
+  "paused_file_positions": [
+    670,
+    853,
+    1245
+  ],
+  "restored_xyz_e_feed_checked": true,
+  "result": "PASS",
+  "resumes": 3,
+  "scope": "synthetic adapted scripts and generated job on VIRTUAL; no physical clearance"
+}

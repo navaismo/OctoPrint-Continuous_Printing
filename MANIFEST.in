@@ -1,0 +1,8 @@
+include LICENSE README.md CHANGELOG.md ROADMAP.md RELEASE_NOTES.md
+recursive-include octoprint_continuous_printing/templates *.jinja2
+recursive-include octoprint_continuous_printing/static *.js *.css
+recursive-include docs *.md *.webp *.svg *.scad *.stl
+recursive-include tests *.py *.js *.json *.gcode
+prune docs/evidence
+exclude docs/real-world-assessment.md
+global-exclude __pycache__ *.py[cod]

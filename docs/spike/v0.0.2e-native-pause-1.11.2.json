@@ -1,0 +1,17 @@
+{
+  "checkpoint_order": [
+    "insert_s1",
+    "reposition_s1",
+    "insert_s2"
+  ],
+  "endpoint": "VIRTUAL",
+  "octoprint": "1.11.2",
+  "paused_file_positions": [
+    87,
+    172,
+    254
+  ],
+  "result": "PASS",
+  "resumes": 3,
+  "scope": "preview-derived boundary sequence; no source commands, scripts, state reconciliation or physical clearance"
+}

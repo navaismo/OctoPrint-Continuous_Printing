@@ -1,0 +1,14 @@
+{
+  "printer": "Synthetic test printer",
+  "coordinate_limits": {"x": [-20, 220], "y": [-20, 220], "z": [0, 250], "source": "synthetic test bounds", "software_endstops_enabled": true},
+  "physical_travel_bounds": null,
+  "service_zones": null,
+  "physically_verified": false,
+  "firmware_reference": {
+    "capabilities": {
+      "ARC_SUPPORT": {"value": true, "provenance": ["synthetic fixture"]},
+      "CNC_WORKSPACE_PLANES": {"value": false, "provenance": ["synthetic fixture"]},
+      "ARC_P_CIRCLES": {"value": false, "provenance": ["synthetic fixture"]}
+    }
+  }
+}

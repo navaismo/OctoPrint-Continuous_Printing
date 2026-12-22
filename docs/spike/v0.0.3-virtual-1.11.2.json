@@ -1,0 +1,17 @@
+{
+  "checkpoint_order": [
+    "insert_1",
+    "reposition_1",
+    "insert_2"
+  ],
+  "endpoint": "VIRTUAL",
+  "octoprint": "1.11.2",
+  "paused_file_positions": [
+    764,
+    1038,
+    1452
+  ],
+  "result": "PASS",
+  "resumes": 3,
+  "scope": "synthetic generated commands, empty pause/resume scripts, compiler-owned parking; physical clearance unverified"
+}

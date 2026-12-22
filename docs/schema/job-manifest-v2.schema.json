@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ocp:job-manifest:2",
+  "title": "OCP compile-only job manifest",
+  "type": "object",
+  "required": ["schema_version", "compiler_version", "mode", "live_print_approved", "validation_status", "profile", "profile_sha256", "firmware_profile", "segments", "compiled", "checkpoints", "source_map", "omitted_lines"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "compiler_version": {"type": "string", "minLength": 1},
+    "mode": {"const": "compile_only"},
+    "live_print_approved": {"const": false},
+    "validation_status": {"const": "pass_compile_only"},
+    "profile": {"type": "object"},
+    "profile_sha256": {"$ref": "#/$defs/sha256"},
+    "firmware_profile": {"type": "string", "minLength": 1},
+    "segments": {"type": "array", "minItems": 2, "maxItems": 16, "items": {"$ref": "#/$defs/segment"}},
+    "compiled": {"type": "object", "required": ["sha256"], "properties": {"sha256": {"$ref": "#/$defs/sha256"}}},
+    "checkpoints": {"type": "array", "items": {"type": "object", "required": ["id", "segment", "type", "after_output_line"]}},
+    "source_map": {"type": "array"},
+    "omitted_lines": {"type": "array"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "segment": {
+      "type": "object",
+      "required": ["id", "source", "sha256", "startup_end", "body_end", "insertion_after_layer", "advance_after_mm", "adapter", "layer_count", "thumbnails", "slicer_version", "transition", "symbolic_transition"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^s[1-9][0-9]*$"},
+        "source": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "startup_end": {"type": "integer", "minimum": 1},
+        "body_end": {"type": "integer", "minimum": 2},
+        "insertion_after_layer": {"type": "integer", "minimum": 1},
+        "advance_after_mm": {"type": ["number", "null"]},
+        "adapter": {"enum": ["reviewed_ranges", "orca"]},
+        "layer_count": {"type": "integer", "minimum": 2},
+        "thumbnails": {"type": "array"},
+        "slicer_version": {"type": ["string", "null"]},
+        "transition": {"type": ["object", "null"]},
+        "symbolic_transition": {"type": ["object", "null"]}
+      }
+    }
+  }
+}

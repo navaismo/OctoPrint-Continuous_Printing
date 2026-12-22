@@ -1,0 +1,4606 @@
+{
+  "summary": {
+    "competing_api_command_sent": true,
+    "delayed_marker_echo_count": 2,
+    "directive_observed": true,
+    "emergency_force_send_logged": true,
+    "emergency_seen_sent_hook": false,
+    "estimated_peak_queued_a": 64,
+    "external_api_command_sent_during_boundary": true,
+    "hybrid_allowed_marker_sent": true,
+    "hybrid_test_marker_suppressed": true,
+    "marker_echo_received": true,
+    "max_sent_gap_ms": 12.32,
+    "no_phase_b_before_explicit_submission": true,
+    "octoprint": "2.0.1",
+    "ordinary_pause_resume_cancel_passed": true,
+    "other_plugin_command_sent_during_boundary": true,
+    "pause_script_sent": true,
+    "phase_a_commands": 80,
+    "post_directive_sent_without_gate": true,
+    "previous_marker_replayed_after_resend": true,
+    "queued_hook_count": 80,
+    "resend_has_untagged_sent_event": true,
+    "resend_sent_hook_count": 2,
+    "resume_script_sent": true,
+    "sent_rate_per_second": 550.47,
+    "tags_on_a": [
+      "api:printer.command",
+      "source:api",
+      "trigger:printer.commands"
+    ],
+    "trace_caveat": "test hooks synchronously append to a local file; results are not production benchmarks",
+    "virtual_delayed_barrier_sequence_completed": true,
+    "virtual_disconnected": true,
+    "virtual_link_drop_and_reconnect": true,
+    "virtual_only": true,
+    "virtual_resend_requested": true,
+    "virtual_resend_sequence_completed": true
+  },
+  "trace": [
+    {
+      "data": "ok",
+      "ms": 0.0,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 12.279,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 13.552,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 16.263,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 25.04,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 26.445,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 29.776,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 34.526,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_000",
+      "ms": 123.921,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_000",
+      "ms": 124.597,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_000",
+      "ms": 125.008,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_000",
+      "ms": 125.604,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_001",
+      "ms": 125.734,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_001",
+      "ms": 125.928,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_002",
+      "ms": 126.094,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_002",
+      "ms": 126.22,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_003",
+      "ms": 126.531,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 126.871,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_003",
+      "ms": 127.13,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_001",
+      "ms": 127.537,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_004",
+      "ms": 127.772,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_001",
+      "ms": 128.005,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_004",
+      "ms": 128.3,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 128.6,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_005",
+      "ms": 128.867,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_005",
+      "ms": 129.012,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_002",
+      "ms": 129.3,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_006",
+      "ms": 129.502,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_002",
+      "ms": 129.682,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_006",
+      "ms": 129.799,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 130.025,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_007",
+      "ms": 130.136,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_003",
+      "ms": 130.58,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_003",
+      "ms": 130.907,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_007",
+      "ms": 131.064,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_008",
+      "ms": 131.251,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 131.62,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_008",
+      "ms": 131.733,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_009",
+      "ms": 131.909,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_004",
+      "ms": 132.25,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_009",
+      "ms": 132.396,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_004",
+      "ms": 132.573,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_010",
+      "ms": 132.696,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 132.928,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_010",
+      "ms": 133.048,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_011",
+      "ms": 133.16,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_011",
+      "ms": 133.433,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_005",
+      "ms": 133.624,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_012",
+      "ms": 133.821,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_005",
+      "ms": 133.97,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_012",
+      "ms": 134.117,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 134.359,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_013",
+      "ms": 134.635,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_013",
+      "ms": 134.791,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_006",
+      "ms": 134.987,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_006",
+      "ms": 135.327,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_014",
+      "ms": 135.408,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 135.645,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_007",
+      "ms": 136.013,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_014",
+      "ms": 136.213,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_007",
+      "ms": 136.362,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_015",
+      "ms": 136.479,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 136.797,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_015",
+      "ms": 136.953,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_016",
+      "ms": 137.138,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_008",
+      "ms": 137.317,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_008",
+      "ms": 137.546,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_016",
+      "ms": 137.655,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 137.866,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_017",
+      "ms": 138.047,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_017",
+      "ms": 138.155,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_018",
+      "ms": 138.297,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_018",
+      "ms": 138.444,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_009",
+      "ms": 138.625,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_019",
+      "ms": 138.809,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_009",
+      "ms": 138.945,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_019",
+      "ms": 139.119,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 139.337,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_020",
+      "ms": 139.444,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_020",
+      "ms": 139.651,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_021",
+      "ms": 139.759,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_010",
+      "ms": 140.015,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_021",
+      "ms": 140.433,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_010",
+      "ms": 140.579,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_022",
+      "ms": 140.694,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_022",
+      "ms": 140.838,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 141.012,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_023",
+      "ms": 141.112,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_023",
+      "ms": 141.302,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_011",
+      "ms": 141.478,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_024",
+      "ms": 141.906,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_024",
+      "ms": 142.042,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_011",
+      "ms": 142.182,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 142.758,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_025",
+      "ms": 143.401,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_025",
+      "ms": 143.589,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_012",
+      "ms": 144.068,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_012",
+      "ms": 144.636,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_026",
+      "ms": 144.822,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_026",
+      "ms": 145.027,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_027",
+      "ms": 145.14,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_027",
+      "ms": 145.202,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_028",
+      "ms": 145.261,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_028",
+      "ms": 145.324,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_029",
+      "ms": 145.382,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_029",
+      "ms": 145.436,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_030",
+      "ms": 145.496,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_030",
+      "ms": 145.556,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_031",
+      "ms": 145.645,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_031",
+      "ms": 145.716,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_032",
+      "ms": 145.786,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_032",
+      "ms": 145.846,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_033",
+      "ms": 145.911,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_033",
+      "ms": 145.973,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_034",
+      "ms": 146.033,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_034",
+      "ms": 149.214,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_035",
+      "ms": 149.47,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_035",
+      "ms": 149.627,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_036",
+      "ms": 149.744,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_036",
+      "ms": 149.83,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_037",
+      "ms": 149.913,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_037",
+      "ms": 149.991,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_038",
+      "ms": 150.07,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_038",
+      "ms": 150.137,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_039",
+      "ms": 150.213,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_039",
+      "ms": 150.284,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_040",
+      "ms": 150.353,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_040",
+      "ms": 150.419,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_041",
+      "ms": 150.485,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_041",
+      "ms": 150.525,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 150.851,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_042",
+      "ms": 154.445,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_042",
+      "ms": 154.592,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_013",
+      "ms": 154.979,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_013",
+      "ms": 155.424,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 155.738,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_043",
+      "ms": 156.785,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_043",
+      "ms": 156.942,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_044",
+      "ms": 157.054,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_044",
+      "ms": 157.155,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_045",
+      "ms": 157.256,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_045",
+      "ms": 157.349,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_046",
+      "ms": 157.45,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_046",
+      "ms": 157.543,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_047",
+      "ms": 157.661,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_047",
+      "ms": 157.756,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_048",
+      "ms": 157.857,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_048",
+      "ms": 157.958,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_049",
+      "ms": 158.065,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_049",
+      "ms": 158.169,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_050",
+      "ms": 158.28,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_050",
+      "ms": 158.389,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_051",
+      "ms": 158.502,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_051",
+      "ms": 158.604,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_052",
+      "ms": 158.711,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_052",
+      "ms": 158.798,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_053",
+      "ms": 158.893,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_053",
+      "ms": 158.98,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_054",
+      "ms": 159.082,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_054",
+      "ms": 159.18,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_055",
+      "ms": 159.309,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_055",
+      "ms": 159.445,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_056",
+      "ms": 159.577,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_056",
+      "ms": 159.684,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_057",
+      "ms": 159.785,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_057",
+      "ms": 159.878,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_058",
+      "ms": 159.973,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_058",
+      "ms": 160.056,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_059",
+      "ms": 160.145,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_059",
+      "ms": 160.23,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_060",
+      "ms": 160.319,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_060",
+      "ms": 160.404,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_061",
+      "ms": 160.497,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_061",
+      "ms": 160.6,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_062",
+      "ms": 160.702,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_062",
+      "ms": 160.795,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_063",
+      "ms": 160.895,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_063",
+      "ms": 160.989,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_064",
+      "ms": 161.091,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_064",
+      "ms": 161.186,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_065",
+      "ms": 161.286,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_065",
+      "ms": 161.377,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_066",
+      "ms": 161.479,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_014",
+      "ms": 161.881,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_014",
+      "ms": 162.317,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 162.587,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_015",
+      "ms": 162.952,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_066",
+      "ms": 163.231,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_067",
+      "ms": 163.334,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_067",
+      "ms": 163.429,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_068",
+      "ms": 163.517,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_068",
+      "ms": 163.609,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_069",
+      "ms": 163.698,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_069",
+      "ms": 163.777,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_070",
+      "ms": 163.861,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_070",
+      "ms": 163.939,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_071",
+      "ms": 164.021,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_071",
+      "ms": 164.1,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_072",
+      "ms": 164.183,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_072",
+      "ms": 164.261,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_073",
+      "ms": 164.349,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_073",
+      "ms": 164.437,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_074",
+      "ms": 164.531,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_074",
+      "ms": 164.637,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_075",
+      "ms": 164.739,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_075",
+      "ms": 164.829,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_076",
+      "ms": 164.923,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_076",
+      "ms": 165.012,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_077",
+      "ms": 165.11,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_077",
+      "ms": 165.199,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_078",
+      "ms": 165.297,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_078",
+      "ms": 165.39,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_079",
+      "ms": 165.485,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_079",
+      "ms": 165.587,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 165.689,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 165.782,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M118 SPK_BOUNDARY_A",
+      "ms": 165.89,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M118 SPK_BOUNDARY_A",
+      "ms": 166.017,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_015",
+      "ms": 166.336,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 166.657,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_016",
+      "ms": 167.04,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_016",
+      "ms": 169.905,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 170.658,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_017",
+      "ms": 170.973,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_017",
+      "ms": 172.16,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 172.533,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_COMPETING",
+      "ms": 176.161,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_A_018",
+      "ms": 176.676,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_018",
+      "ms": 177.098,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_COMPETING",
+      "ms": 177.193,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 181.482,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_019",
+      "ms": 182.002,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_019",
+      "ms": 182.775,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 183.009,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_020",
+      "ms": 183.453,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_020",
+      "ms": 183.723,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 183.907,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_021",
+      "ms": 184.261,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_021",
+      "ms": 184.432,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 184.575,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_022",
+      "ms": 184.778,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_022",
+      "ms": 185.008,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 185.139,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_023",
+      "ms": 186.487,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_023",
+      "ms": 186.821,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 187.24,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_024",
+      "ms": 187.509,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_024",
+      "ms": 187.783,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 187.943,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_025",
+      "ms": 188.181,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_025",
+      "ms": 188.452,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 188.621,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_026",
+      "ms": 188.912,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_026",
+      "ms": 189.068,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 189.205,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_027",
+      "ms": 189.523,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_027",
+      "ms": 189.615,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 189.776,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_028",
+      "ms": 190.027,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_028",
+      "ms": 190.251,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 190.396,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_029",
+      "ms": 190.697,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_029",
+      "ms": 190.857,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 190.992,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_030",
+      "ms": 191.269,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_030",
+      "ms": 191.427,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 191.574,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_031",
+      "ms": 191.871,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_031",
+      "ms": 192.032,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 192.174,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_032",
+      "ms": 192.456,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_032",
+      "ms": 192.612,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 192.759,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_033",
+      "ms": 192.978,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_033",
+      "ms": 193.215,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 193.361,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_034",
+      "ms": 193.592,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_034",
+      "ms": 193.822,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 193.961,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_035",
+      "ms": 194.165,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_035",
+      "ms": 194.394,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 194.568,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_036",
+      "ms": 194.811,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_036",
+      "ms": 195.082,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 195.268,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_037",
+      "ms": 195.523,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_037",
+      "ms": 195.971,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 196.104,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_038",
+      "ms": 196.347,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_038",
+      "ms": 196.829,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 197.176,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_039",
+      "ms": 197.518,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_039",
+      "ms": 197.859,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 200.29,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_040",
+      "ms": 201.244,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_040",
+      "ms": 201.683,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 201.845,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_041",
+      "ms": 202.167,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_041",
+      "ms": 202.515,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 202.705,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_042",
+      "ms": 203.816,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_042",
+      "ms": 204.002,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 204.334,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_043",
+      "ms": 204.765,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_043",
+      "ms": 205.18,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 205.475,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_044",
+      "ms": 205.757,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_044",
+      "ms": 206.177,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 206.488,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_045",
+      "ms": 207.047,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_045",
+      "ms": 207.425,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 207.827,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_046",
+      "ms": 208.265,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_046",
+      "ms": 208.414,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 208.64,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_047",
+      "ms": 209.011,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_047",
+      "ms": 209.21,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 209.521,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_048",
+      "ms": 209.791,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_048",
+      "ms": 210.277,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 210.627,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_049",
+      "ms": 211.023,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_049",
+      "ms": 211.492,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 211.814,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_050",
+      "ms": 212.136,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_050",
+      "ms": 212.485,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 212.744,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_051",
+      "ms": 213.343,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_051",
+      "ms": 213.615,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 214.023,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_052",
+      "ms": 214.367,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_052",
+      "ms": 214.663,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 214.842,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_053",
+      "ms": 215.381,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_053",
+      "ms": 216.384,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 216.792,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_054",
+      "ms": 217.436,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_054",
+      "ms": 217.674,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 218.153,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_055",
+      "ms": 218.65,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_055",
+      "ms": 219.173,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 219.486,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_056",
+      "ms": 219.954,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_056",
+      "ms": 220.487,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 220.838,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_057",
+      "ms": 222.35,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_057",
+      "ms": 222.778,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 223.082,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_058",
+      "ms": 223.654,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_058",
+      "ms": 223.88,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 224.216,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_059",
+      "ms": 224.929,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_059",
+      "ms": 225.128,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 225.51,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_060",
+      "ms": 227.032,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_060",
+      "ms": 227.234,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 227.78,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_061",
+      "ms": 228.388,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_061",
+      "ms": 228.746,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 229.232,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_062",
+      "ms": 229.814,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_062",
+      "ms": 229.989,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 230.358,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_063",
+      "ms": 230.769,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_063",
+      "ms": 241.918,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 242.251,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_064",
+      "ms": 243.084,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_064",
+      "ms": 243.763,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 244.11,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_065",
+      "ms": 244.652,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_065",
+      "ms": 246.852,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 247.522,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_066",
+      "ms": 249.407,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_066",
+      "ms": 249.739,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 250.165,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_067",
+      "ms": 250.726,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_067",
+      "ms": 251.744,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 252.048,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_068",
+      "ms": 252.768,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_068",
+      "ms": 253.024,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 253.381,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_069",
+      "ms": 253.99,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_069",
+      "ms": 254.716,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 255.039,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_070",
+      "ms": 255.863,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_070",
+      "ms": 256.468,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 256.839,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_071",
+      "ms": 257.324,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_071",
+      "ms": 258.663,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 258.989,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_072",
+      "ms": 259.721,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_072",
+      "ms": 260.087,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 260.336,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_073",
+      "ms": 260.709,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_073",
+      "ms": 261.51,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 261.867,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_074",
+      "ms": 262.356,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_074",
+      "ms": 262.544,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 263.004,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_075",
+      "ms": 263.493,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_075",
+      "ms": 263.895,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 264.255,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_076",
+      "ms": 264.785,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_076",
+      "ms": 264.906,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 265.088,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_077",
+      "ms": 265.472,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_077",
+      "ms": 265.805,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 265.997,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_078",
+      "ms": 267.315,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_078",
+      "ms": 267.661,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 268.108,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_A_079",
+      "ms": 268.521,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_A_079",
+      "ms": 268.894,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 269.209,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M400",
+      "ms": 269.748,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 271.007,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M118 SPK_BOUNDARY_A",
+      "ms": 271.525,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "SPK_BOUNDARY_A",
+      "ms": 273.608,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 273.963,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_COMPETING",
+      "ms": 275.152,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_COMPETING",
+      "ms": 275.48,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 275.772,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_EXTERNAL",
+      "ms": 296.058,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok T:21.30/ 0.00 B:21.30/ 0.00 @:64\n",
+      "ms": 296.377,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_EXTERNAL",
+      "ms": 296.691,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_TRIGGER_PLUGIN",
+      "ms": 297.173,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_EXTERNAL",
+      "ms": 297.892,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_EXTERNAL",
+      "ms": 298.075,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 298.317,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_TRIGGER_PLUGIN",
+      "ms": 298.665,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_PLUGIN_COMMAND",
+      "ms": 299.742,
+      "phase": "queuing",
+      "tags": [
+        "plugin:ocp_spike_probe",
+        "source:plugin",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_PLUGIN_COMMAND",
+      "ms": 300.374,
+      "phase": "queued",
+      "tags": [
+        "plugin:ocp_spike_probe",
+        "source:plugin",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_TRIGGER_PLUGIN",
+      "ms": 300.778,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_TRIGGER_PLUGIN",
+      "ms": 301.579,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 302.627,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_PLUGIN_COMMAND",
+      "ms": 303.074,
+      "phase": "sent",
+      "tags": [
+        "plugin:ocp_spike_probe",
+        "source:plugin",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_PLUGIN_COMMAND",
+      "ms": 303.405,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 303.765,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_C_DENY",
+      "ms": 316.757,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_C_DENY",
+      "ms": 317.511,
+      "phase": "experiment_suppressed",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_C_ALLOW",
+      "ms": 317.738,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_C_ALLOW",
+      "ms": 317.928,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_C_ALLOW",
+      "ms": 318.344,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_C_ALLOW",
+      "ms": 320.284,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 320.9,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_B_000",
+      "ms": 347.591,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_B_000",
+      "ms": 348.023,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 348.247,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 348.416,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M118 SPK_BOUNDARY_B",
+      "ms": 348.609,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M118 SPK_BOUNDARY_B",
+      "ms": 348.77,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_B_000",
+      "ms": 357.366,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "echo:SPK_B_000",
+      "ms": 358.138,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 358.382,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M400",
+      "ms": 358.739,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 359.043,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M118 SPK_BOUNDARY_B",
+      "ms": 359.391,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "SPK_BOUNDARY_B",
+      "ms": 360.433,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 360.862,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 489.574,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_DIRECTIVE_PRE",
+      "ms": 492.711,
+      "phase": "queuing",
+      "tags": [
+        "fileline:1",
+        "filepos:23",
+        "source:file"
+      ]
+    },
+    {
+      "data": "M117 SPK_DIRECTIVE_PRE",
+      "ms": 494.001,
+      "phase": "queued",
+      "tags": [
+        "fileline:1",
+        "filepos:23",
+        "source:file"
+      ]
+    },
+    {
+      "data": "M117 SPK_DIRECTIVE_PRE",
+      "ms": 500.337,
+      "phase": "sent",
+      "tags": [
+        "fileline:1",
+        "filepos:23",
+        "source:file"
+      ]
+    },
+    {
+      "data": "echo:SPK_DIRECTIVE_PRE",
+      "ms": 500.593,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 501.072,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "OCP_CHECKPOINT insert_1",
+      "ms": 501.815,
+      "phase": "at_queuing",
+      "tags": [
+        "fileline:2",
+        "filepos:48",
+        "source:file"
+      ]
+    },
+    {
+      "data": "M117 SPK_DIRECTIVE_POST",
+      "ms": 502.308,
+      "phase": "queuing",
+      "tags": [
+        "fileline:3",
+        "filepos:72",
+        "source:file"
+      ]
+    },
+    {
+      "data": "M117 SPK_DIRECTIVE_POST",
+      "ms": 502.545,
+      "phase": "queued",
+      "tags": [
+        "fileline:3",
+        "filepos:72",
+        "source:file"
+      ]
+    },
+    {
+      "data": "M117 SPK_DIRECTIVE_POST",
+      "ms": 503.164,
+      "phase": "sent",
+      "tags": [
+        "fileline:3",
+        "filepos:72",
+        "source:file"
+      ]
+    },
+    {
+      "data": "echo:SPK_DIRECTIVE_POST",
+      "ms": 504.907,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 505.519,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M400",
+      "ms": 522.883,
+      "phase": "queuing",
+      "tags": [
+        "source:job"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 523.225,
+      "phase": "queued",
+      "tags": [
+        "source:job"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 523.869,
+      "phase": "sent",
+      "tags": [
+        "source:job"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 527.143,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 635.883,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 639.61,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M400",
+      "ms": 656.815,
+      "phase": "queuing",
+      "tags": [
+        "api:job",
+        "source:api",
+        "source:job",
+        "trigger:comm.set_pause",
+        "trigger:pause",
+        "trigger:printer.pause_print",
+        "trigger:record_position"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 657.735,
+      "phase": "queued",
+      "tags": [
+        "api:job",
+        "source:api",
+        "source:job",
+        "trigger:comm.set_pause",
+        "trigger:pause",
+        "trigger:printer.pause_print",
+        "trigger:record_position"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 1642.272,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M400",
+      "ms": 1643.798,
+      "phase": "sent",
+      "tags": [
+        "api:job",
+        "source:api",
+        "source:job",
+        "trigger:comm.set_pause",
+        "trigger:pause",
+        "trigger:printer.pause_print",
+        "trigger:record_position"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 1644.034,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok X:0.0 Y:0.0 Z:0.0 E:0.0 Count: A:0 B:0 C:0",
+      "ms": 1645.28,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_PAUSE_SCRIPT",
+      "ms": 1648.834,
+      "phase": "queuing",
+      "tags": [
+        "script:afterPrintPaused",
+        "source:job",
+        "source:script",
+        "trigger:comm.send_gcode_script",
+        "trigger:printer.script"
+      ]
+    },
+    {
+      "data": "M117 SPK_PAUSE_SCRIPT",
+      "ms": 1649.901,
+      "phase": "queued",
+      "tags": [
+        "script:afterPrintPaused",
+        "source:job",
+        "source:script",
+        "trigger:comm.send_gcode_script",
+        "trigger:printer.script"
+      ]
+    },
+    {
+      "data": "M117 SPK_PAUSE_SCRIPT",
+      "ms": 1650.202,
+      "phase": "sent",
+      "tags": [
+        "script:afterPrintPaused",
+        "source:job",
+        "source:script",
+        "trigger:comm.send_gcode_script",
+        "trigger:printer.script"
+      ]
+    },
+    {
+      "data": "echo:SPK_PAUSE_SCRIPT",
+      "ms": 1652.316,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 1652.636,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_RESUME_SCRIPT",
+      "ms": 1772.6,
+      "phase": "queuing",
+      "tags": [
+        "script:beforePrintResumed",
+        "source:job",
+        "source:script",
+        "trigger:comm.send_gcode_script",
+        "trigger:printer.script"
+      ]
+    },
+    {
+      "data": "M117 SPK_RESUME_SCRIPT",
+      "ms": 1773.706,
+      "phase": "queued",
+      "tags": [
+        "script:beforePrintResumed",
+        "source:job",
+        "source:script",
+        "trigger:comm.send_gcode_script",
+        "trigger:printer.script"
+      ]
+    },
+    {
+      "data": "M117 SPK_RESUME_SCRIPT",
+      "ms": 1775.692,
+      "phase": "sent",
+      "tags": [
+        "script:beforePrintResumed",
+        "source:job",
+        "source:script",
+        "trigger:comm.send_gcode_script",
+        "trigger:printer.script"
+      ]
+    },
+    {
+      "data": "echo:SPK_RESUME_SCRIPT",
+      "ms": 1776.578,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 1776.908,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 2782.929,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 2783.172,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 2783.653,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 2785.689,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 2787.379,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 2788.254,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "!!DEBUG:sleep_after_next M400 2",
+      "ms": 2807.654,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "!!DEBUG:sleep_after_next M400 2",
+      "ms": 2808.148,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 2808.24,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 2808.284,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M118 SPK_DELAY_DONE",
+      "ms": 2808.321,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M118 SPK_DELAY_DONE",
+      "ms": 2808.355,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "!!DEBUG:sleep_after_next M400 2",
+      "ms": 2811.058,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 2811.732,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 4812.362,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M118 SPK_DELAY_DONE",
+      "ms": 4812.769,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "SPK_DELAY_DONE",
+      "ms": 4813.126,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 4813.316,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "!!DEBUG:trigger_resend_lineno",
+      "ms": 4910.086,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "!!DEBUG:trigger_resend_lineno",
+      "ms": 4910.681,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "!!DEBUG:trigger_resend_lineno",
+      "ms": 4910.953,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_RESEND_TEST",
+      "ms": 4911.415,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_RESEND_TEST",
+      "ms": 4911.51,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 4911.577,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M400",
+      "ms": 4911.624,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M118 SPK_RESEND_DONE",
+      "ms": 4911.669,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M118 SPK_RESEND_DONE",
+      "ms": 4911.709,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "M117 SPK_RESEND_TEST",
+      "ms": 4913.901,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "Error: expected line 14 got 15",
+      "ms": 4914.825,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "Resend:14",
+      "ms": 4915.113,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 4915.842,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M118 SPK_DELAY_DONE",
+      "ms": 4916.679,
+      "phase": "sent",
+      "tags": []
+    },
+    {
+      "data": "SPK_DELAY_DONE",
+      "ms": 4917.082,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 4917.45,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M117 SPK_RESEND_TEST",
+      "ms": 4917.931,
+      "phase": "sent",
+      "tags": []
+    },
+    {
+      "data": "echo:SPK_RESEND_TEST",
+      "ms": 4918.053,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 4918.302,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M400",
+      "ms": 4918.558,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 4918.916,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M118 SPK_RESEND_DONE",
+      "ms": 4919.312,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "SPK_RESEND_DONE",
+      "ms": 4919.417,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 4919.642,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "!!DEBUG:drop_connection",
+      "ms": 5033.481,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "!!DEBUG:drop_connection",
+      "ms": 5034.149,
+      "phase": "queued",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "!!DEBUG:drop_connection",
+      "ms": 5034.416,
+      "phase": "sent",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    },
+    {
+      "data": "ok",
+      "ms": 6209.464,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 6217.605,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 6217.853,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 6217.987,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 6229.59,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 6230.977,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 6232.435,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "ok",
+      "ms": 6235.223,
+      "phase": "received",
+      "tags": []
+    },
+    {
+      "data": "M112",
+      "ms": 6361.958,
+      "phase": "queuing",
+      "tags": [
+        "api:printer.command",
+        "source:api",
+        "trigger:printer.commands"
+      ]
+    }
+  ]
+}

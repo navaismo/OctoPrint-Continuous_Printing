@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Local analysis can contain complete source G-code and machine-specific details.
+artifacts/real-conditional-job/
+artifacts/v0.0.5.dev4/
+docs/evidence/
+docs/real-world-assessment.md
+plans/ender3v3se-confirmed-reference.json
+
+# Generated review files and logs may contain private source data.
+artifacts/v0.0.6/
+artifacts/v0.0.6.dev1/
+
+# Locally built release packages.
+artifacts/v0.1.0-alpha/
+
+# Keep local archives and generated artifacts out of the public repository.
+/Archive.zip
+/artifacts/
